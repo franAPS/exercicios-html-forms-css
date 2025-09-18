@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agrupando Campos</title>
+</head>
+<body>
+    <h1>Agrupando Campos</h1>
+    <form action="#">
+        <fieldset>
+            <legend>Informações Pessoais</legend>
+            <label for="nome">Nome:</label>
+            <input type="text" id="nome" name="nome"><br><br>
+            
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email"><br><br>
+        </fieldset>
+        
+        <br>
+        
+        <fieldset>
+            <legend>Preferências</legend>
+            <p>Selecione sua preferência de contato:</p>
+            <input type="radio" id="email-pref" name="contato" value="email">
+            <label for="email-pref">Email</label><br>
+            <input type="radio" id="telefone-pref" name="contato" value="telefone">
+            <label for="telefone-pref">Telefone</label><br>
+        </fieldset>
+        
+        <br>
+        <input type="submit" value="Enviar">
+    </form>
+</body>
+</html>

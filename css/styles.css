@@ -1,0 +1,130 @@
+/* ==============================
+   Exercício 10 - Estilo básico
+================================= */
+h1 {
+    color: #2c3e50; /* azul escuro */
+    font-size: 2em;
+    margin-bottom: 10px;
+}
+
+p {
+    color: #8e44ad; /* roxo */
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+ul {
+    list-style-type: disc; /* Ícone do <li> */
+    padding-left: 20px;
+}
+
+ul li {
+    color: #16a085; /* verde água */
+}
+
+/* ==============================
+   Exercício 11 - Formatação de Texto
+================================= */
+b {
+    color: #e74c3c; /* vermelho */
+}
+
+i {
+    color: #2980b9; /* azul */
+}
+
+strong {
+    color: #27ae60; /* verde */
+}
+
+/* ==============================
+   Exercício 12 - Separar HTML e CSS
+   (Estilos genéricos para reaproveitamento)
+================================= */
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+
+/* ==============================
+   Exercício 13 - Implementação de Fontes
+   Usando Google Fonts: Inter
+================================= */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap');
+
+body {
+    font-family: 'Inter', sans-serif;
+}
+
+h1 {
+    font-weight: 700;
+}
+
+p {
+    font-weight: 400;
+}
+
+/* ==============================
+   Exercício 14 - Alinhamento Básico
+================================= */
+.left {
+    text-align: left;
+    color: #d35400; /* laranja */
+}
+
+.center {
+    text-align: center;
+    color: #8e44ad; /* roxo */
+}
+
+.right {
+    text-align: right;
+    color: #2ecc71; /* verde */
+}
+
+/* ==============================
+   Exercício 15 - Fundo de cor sólida
+================================= */
+body.solid-bg {
+    background-color: #3498db;
+    color: white;
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+/* ==============================
+   Exercício 16 - Fundo com Imagem
+================================= */
+body.image-bg {
+    background-image: url('https://via.placeholder.com/1200x800');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+/* ==============================
+   Exercício 17 - Fundo Gradiente
+================================= */
+body.gradient-bg {
+    background: linear-gradient(to right, #FF5733, #FFC300);
+    color: white;
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+/* ==============================
+   Exercício 18 - Fundo com múltiplas imagens
+================================= */
+body.multi-bg {
+    background-image: 
+        url('https://www.calliaweb.co.uk/wp-content/uploads/2015/10/600x400.jpg'),
+        url('https://www.calliaweb.co.uk/wp-content/uploads/2015/10/450x300.jpg');
+    background-size: 60%, 30%;
+    background-position: top left, bottom right;
+    background-repeat: no-repeat;
+    color: white;
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
